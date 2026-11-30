@@ -1,0 +1,48 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Banco de dados" id="ZKiR8NOkceoOnQe4xBFc">
+    <mxGraphModel dx="1077" dy="1600" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Rd9WwPB2fWvPgBGjVJ07-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;align=left;spacingLeft=10;spacingTop=8;" value="organizadora&#xa;--------------------&#xa;PK id: INT&#xa;nome: VARCHAR(100)" vertex="1">
+          <mxGeometry height="110" width="220" x="40" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Rd9WwPB2fWvPgBGjVJ07-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;align=left;spacingLeft=10;spacingTop=8;" value="festa&#xa;--------------------&#xa;PK id: INT&#xa;FK organizadora_id: INT&#xa;data: DATE&#xa;horario: TIME" vertex="1">
+          <mxGeometry height="179.54" width="254.15" x="421" y="-47.00000000000001" as="geometry" />
+        </mxCell>
+        <mxCell id="Rd9WwPB2fWvPgBGjVJ07-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;align=left;spacingLeft=10;spacingTop=8;" value="cardapio&#xa;--------------------&#xa;PK id: INT&#xa;FK festa_id: INT&#xa;descricao: VARCHAR(255)" vertex="1">
+          <mxGeometry height="154.78" width="254.15" x="807" y="-150" as="geometry" />
+        </mxCell>
+        <mxCell id="Rd9WwPB2fWvPgBGjVJ07-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;align=left;spacingLeft=10;spacingTop=8;" value="decoracao&#xa;--------------------&#xa;PK id: INT&#xa;FK festa_id: INT&#xa;descricao: VARCHAR(255)" vertex="1">
+          <mxGeometry height="154.78" width="254.15" x="845" y="75.22" as="geometry" />
+        </mxCell>
+        <mxCell id="Rd9WwPB2fWvPgBGjVJ07-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;align=left;spacingLeft=10;spacingTop=8;" value="atracao&#xa;--------------------&#xa;PK id: INT&#xa;FK festa_id: INT&#xa;nome: VARCHAR(100)" vertex="1">
+          <mxGeometry height="154.78" width="254.15" x="647" y="414" as="geometry" />
+        </mxCell>
+        <mxCell id="Rd9WwPB2fWvPgBGjVJ07-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14;align=left;spacingLeft=10;spacingTop=8;" value="item_festa&#xa;--------------------&#xa;PK id: INT&#xa;FK festa_id: INT&#xa;descricao: VARCHAR(255)&#xa;organizado: BOOLEAN" vertex="1">
+          <mxGeometry height="179.54" width="254.15" x="202" y="379" as="geometry" />
+        </mxCell>
+        <mxCell id="Rd9WwPB2fWvPgBGjVJ07-7" edge="1" parent="1" source="Rd9WwPB2fWvPgBGjVJ07-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeWidth=2;" target="Rd9WwPB2fWvPgBGjVJ07-2" value="1 : N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Rd9WwPB2fWvPgBGjVJ07-8" edge="1" parent="1" source="Rd9WwPB2fWvPgBGjVJ07-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeWidth=2;" target="Rd9WwPB2fWvPgBGjVJ07-3" value="1 : 1 (proposta)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Rd9WwPB2fWvPgBGjVJ07-9" edge="1" parent="1" source="Rd9WwPB2fWvPgBGjVJ07-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeWidth=2;" target="Rd9WwPB2fWvPgBGjVJ07-4" value="1 : 0..1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Rd9WwPB2fWvPgBGjVJ07-10" edge="1" parent="1" source="Rd9WwPB2fWvPgBGjVJ07-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeWidth=2;" target="Rd9WwPB2fWvPgBGjVJ07-5" value="1 : N (proposta)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="548.1" y="256.5" />
+              <mxPoint x="774.1" y="256.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rd9WwPB2fWvPgBGjVJ07-11" edge="1" parent="1" source="Rd9WwPB2fWvPgBGjVJ07-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeWidth=2;" target="Rd9WwPB2fWvPgBGjVJ07-6" value="1 : N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
