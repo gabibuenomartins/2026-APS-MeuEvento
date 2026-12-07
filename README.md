@@ -27,7 +27,7 @@ As seções marcadas como concluídas possuem conteúdo no repositório. As nece
 | 4.2.4 Modelagem de Sequência | [docs/4.2.4-sequencia.md](docs/4.2.4-sequencia.md) | ✅ |
 | 4.2.5 Modelagem de Atividade | [docs/4.2.5-atividade.md](docs/4.2.5-atividade.md) | ✅ |
 | 4.2.6 Modelagem de Banco de Dados | [docs/4.2.6-banco-de-dados.md](docs/4.2.6-banco-de-dados.md) | ✅ |
-| 4.2.7 Design de Interface | [docs/4.2.7-design-de-interface.md](docs/4.2.7-design-de-interface.md) | ⚠️ Protótipo de três telas montado e conectado no Figma; link compartilhável e PNGs no repositório pendentes |
+| 4.2.7 Design de Interface | [docs/4.2.7-design-de-interface.md](docs/4.2.7-design-de-interface.md) | ✅ Protótipo de três telas no Figma, com link compartilhável e imagens PNG no repositório |
 
 ## Tecnologias
 
@@ -37,11 +37,11 @@ As seções marcadas como concluídas possuem conteúdo no repositório. As nece
 
 **Protótipo de baixa fidelidade — três telas:**
 
-1. [Tela 1 — Definir data e horário](prototipos/tela-1.png)
-2. [Tela 2 — Confirmação do registro](prototipos/tela-2.png)
-3. [Tela 3 — Organizar o cardápio](prototipos/tela-3.png)
+1. [Tela 1 — Painel inicial](prototipos/tela-1.png)
+2. [Tela 2 — Organizar o cardápio](prototipos/tela-2.png)
+3. [Tela 3 — Confirmação da data e do horário](prototipos/tela-3.png)
 
-As imagens PNG devem ser exportadas do Figma e adicionadas à pasta `prototipos/` com esses nomes. [Abrir protótipo navegável no Figma](https://www.figma.com/proto/zmzXYwgwFrIEee8k2qD0Hh/Sem-t%C3%ADtulo?node-id=0-1&t=bTpTfAV60723d4AJ-1).
+As três imagens foram exportadas em PNG e estão armazenadas na pasta `prototipos/`. [Abrir protótipo navegável no Figma](https://www.figma.com/proto/zmzXYwgwFrIEee8k2qD0Hh/Sem-t%C3%ADtulo?node-id=0-1&t=bTpTfAV60723d4AJ-1).
 
 ## Pendências de validação com a cliente
 
