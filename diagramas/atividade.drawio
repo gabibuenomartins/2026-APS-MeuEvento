@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="atividade-meuevento" name="Atividade - Definir data e horário">
+    <mxGraphModel dx="1400" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="lane1" value="Organizadora da festa" style="swimlane;horizontal=0;startSize=34;html=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="40" y="40" width="620" height="1080" as="geometry"/></mxCell>
+        <mxCell id="lane2" value="Sistema MeuEvento" style="swimlane;horizontal=0;startSize=34;html=1;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="660" y="40" width="700" height="1080" as="geometry"/></mxCell>
+        <mxCell id="start" value="" style="ellipse;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="lane1"><mxGeometry x="275" y="70" width="28" height="28" as="geometry"/></mxCell>
+        <mxCell id="a1" value="Solicitar registro" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=14;" vertex="1" parent="lane1"><mxGeometry x="185" y="130" width="210" height="60" as="geometry"/></mxCell>
+        <mxCell id="s1" value="Solicitar data e horário" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=14;" vertex="1" parent="lane2"><mxGeometry x="205" y="220" width="230" height="60" as="geometry"/></mxCell>
+        <mxCell id="a2" value="Informar data e horário" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=14;" vertex="1" parent="lane1"><mxGeometry x="185" y="310" width="210" height="60" as="geometry"/></mxCell>
+        <mxCell id="d1" value="Deseja alterar?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;" vertex="1" parent="lane1"><mxGeometry x="225" y="405" width="130" height="90" as="geometry"/></mxCell>
+        <mxCell id="a3" value="Informar novos dados" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=14;" vertex="1" parent="lane1"><mxGeometry x="185" y="540" width="210" height="60" as="geometry"/></mxCell>
+        <mxCell id="s2" value="Verificar preenchimento" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=14;" vertex="1" parent="lane2"><mxGeometry x="205" y="650" width="230" height="60" as="geometry"/></mxCell>
+        <mxCell id="d2" value="Dados preenchidos?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;" vertex="1" parent="lane2"><mxGeometry x="255" y="745" width="130" height="90" as="geometry"/></mxCell>
+        <mxCell id="s3" value="Registrar data e horário" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=14;" vertex="1" parent="lane2"><mxGeometry x="410" y="875" width="220" height="60" as="geometry"/></mxCell>
+        <mxCell id="s4" value="Informar registro realizado" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=14;" vertex="1" parent="lane2"><mxGeometry x="410" y="970" width="220" height="60" as="geometry"/></mxCell>
+        <mxCell id="end1" value="" style="ellipse;shape=doubleEllipse;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="lane2"><mxGeometry x="505" y="1050" width="32" height="32" as="geometry"/></mxCell>
+        <mxCell id="s5" value="Informar que data e horário são obrigatórios" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;" vertex="1" parent="lane2"><mxGeometry x="25" y="875" width="250" height="70" as="geometry"/></mxCell>
+        <mxCell id="end2" value="" style="ellipse;shape=doubleEllipse;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;" vertex="1" parent="lane2"><mxGeometry x="135" y="980" width="32" height="32" as="geometry"/></mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="lane1" source="start" target="a1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="a1" target="s1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="s1" target="a2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="lane1" source="a2" target="d1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e5" value="sim" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="lane1" source="d1" target="a3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6" value="não" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="d1" target="s2"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="610" y="490"/><mxPoint x="900" y="490"/><mxPoint x="900" y="720"/></Array></mxGeometry></mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="a3" target="s2"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="610" y="610"/><mxPoint x="900" y="610"/></Array></mxGeometry></mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="lane2" source="s2" target="d2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e9" value="sim" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="lane2" source="d2" target="s3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e10" value="não" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="lane2" source="d2" target="s5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="lane2" source="s3" target="s4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="lane2" source="s4" target="end1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="lane2" source="s5" target="end2"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
