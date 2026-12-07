@@ -1,12 +1,10 @@
 # MeuEvento: ajuda a organizar festas e eventos
 
-> **Antes de tudo.** Este é o modelo do Projeto Integrador de Análise e Projeto de Sistemas. Se você está lendo isto no seu próprio repositório, deu certo. Troque o título acima pelo nome do seu sistema e por uma frase que diga o que ele faz, preencha a autoria e o cliente e apague este aviso.
-
-Projeto Integrador de Análise e Projeto de Sistemas, 2026.
+Projeto Integrador de Análise e Projeto de Sistemas, 2026.  
 IFPR, Centro de Referência Ponta Grossa. Técnico em Informática Integrado ao Ensino Médio.
 
-Autoria: Gabriele Bueno Martins
-Cliente: Ana, pessoa que precisa organizar uma festa e não sabe por onde começar.
+**Autoria:** Gabriele Bueno Martins  
+**Cliente:** Ana, pessoa que precisa organizar uma festa e não sabe por onde começar.
 
 ## Apresentação do projeto
 
@@ -14,16 +12,16 @@ O MeuEvento é um sistema para ajudar pessoas que precisam organizar uma festa o
 
 ## Documento do projeto
 
-A numeração é a do modelo de trabalho do IFPR, a mesma dos trabalhos de Projeto e Desenvolvimento de Sistemas. Quando uma seção ficar pronta, troque o ⬜ por ✅.
+A numeração é a do modelo de trabalho do IFPR. As seções marcadas como concluídas possuem conteúdo no repositório; as decisões que dependem de confirmação da cliente permanecem identificadas no levantamento de requisitos.
 
 | Seção | Arquivo | Situação |
 |---|---|---|
-| 3.1 Abordagem de Desenvolvimento | [docs/3.1-abordagem-de-desenvolvimento.md](docs/3.1-abordagem-de-desenvolvimento.md) | ⬜ |
-| 3.2 Ferramentas e Tecnologias | [docs/3.2-ferramentas-e-tecnologias.md](docs/3.2-ferramentas-e-tecnologias.md) | ⬜ |
-| 3.3 Arquitetura do Sistema | [docs/3.3-arquitetura-do-sistema.md](docs/3.3-arquitetura-do-sistema.md) | ⬜ |
-| 4.1 Descrição do Projeto | [docs/4.1-descricao-do-projeto.md](docs/4.1-descricao-do-projeto.md) | ⬜ |
-| 4.2 Análise do Sistema | [docs/4.2-analise-do-sistema.md](docs/4.2-analise-do-sistema.md) | ⬜ |
-| 4.2.1 Levantamento de Requisitos | [docs/4.2.1-levantamento-de-requisitos.md](docs/4.2.1-levantamento-de-requisitos.md) | ✅ |
+| 3.1 Abordagem de Desenvolvimento | [docs/3.1-abordagem-de-desenvolvimento.md](docs/3.1-abordagem-de-desenvolvimento.md) | ✅ |
+| 3.2 Ferramentas e Tecnologias | [docs/3.2-ferramentas-e-tecnologias.md](docs/3.2-ferramentas-e-tecnologias.md) | Não integra a entrega de 2026 |
+| 3.3 Arquitetura do Sistema | [docs/3.3-arquitetura-do-sistema.md](docs/3.3-arquitetura-do-sistema.md) | Não integra a entrega de 2026 |
+| 4.1 Descrição do Projeto | [docs/4.1-descricao-do-projeto.md](docs/4.1-descricao-do-projeto.md) | ✅ |
+| 4.2 Análise do Sistema | [docs/4.2-analise-do-sistema.md](docs/4.2-analise-do-sistema.md) | Não integra a entrega de 2026 |
+| 4.2.1 Levantamento de Requisitos | [docs/4.2.1-levantamento-de-requisitos.md](docs/4.2.1-levantamento-de-requisitos.md) | ✅ Conteúdo inicial; validação com a cliente pendente |
 | 4.2.2 Modelagem de Casos de Uso | [docs/4.2.2-casos-de-uso.md](docs/4.2.2-casos-de-uso.md) | ✅ |
 | 4.2.3 Modelagem de Classes | [docs/4.2.3-classes.md](docs/4.2.3-classes.md) | ✅ |
 | 4.2.4 Modelagem de Sequência | [docs/4.2.4-sequencia.md](docs/4.2.4-sequencia.md) | ✅ |
@@ -33,25 +31,35 @@ A numeração é a do modelo de trabalho do IFPR, a mesma dos trabalhos de Proje
 
 ## Tecnologias
 
-> 🔒 Preenchida na Aula 30, junto com a seção 3.2. Aqui entra um resumo das ferramentas com que o sistema seria construído.
+> 🔒 Esta parte não faz parte do Projeto Integrador em 2026. Deixe como está.
 
 ## Demonstração
 
-> 🔒 Preenchida na Aula 29, junto com a seção 4.2.7. Aqui entra a imagem da tela principal do protótipo.
+**Protótipo da tela inicial do MeuEvento:**
+
+![Protótipo da tela inicial do MeuEvento](prototipos/tela-inicial.svg)
+
+Fonte: Autoria própria (2026). O protótipo é uma proposta de interface, ainda sujeita à validação com a cliente.
+
+## Pendências de validação com a cliente
+
+O levantamento inicial registra pontos que não devem ser tratados como decisões confirmadas antes de conversar com Ana:
+
+- Confirmar se ela deseja acompanhar os itens já organizados (F2, HU02 e RF05).
+- Confirmar se deseja concentrar todas as informações da festa em um único lugar (F3, HU03 e RF06).
+- Confirmar a forma de acesso ao sistema e a disponibilidade das informações (RNF02).
+- Confirmar a regra de exclusão: se uma festa for excluída, seus itens de organização também devem ser excluídos?
+- Confirmar se cada festa terá exatamente um cardápio e no máximo uma decoração.
 
 ## Como este repositório funciona
 
-Cada seção do documento mora num arquivo dentro de `docs/`, com o número do modelo do IFPR no nome. Não renomeie esses arquivos. É pelo nome que eu encontro cada seção na hora de corrigir.
+Cada seção do documento mora num arquivo dentro de `docs/`, com o número do modelo do IFPR no nome. Não renomeie esses arquivos.
 
-As seções entram uma por aula. Enquanto a vez de uma seção não chega, o arquivo dela mostra um cadeado 🔒. Na aula, o molde chega pelo AVA junto com a mesma seção pronta do BiblioTech.
-
-Os diagramas vão para `diagramas/`, com arquivo `.drawio` para edição e versão visual `.svg` ou `.png` para exibição. As telas do protótipo vão para `prototipos/`.
+Os diagramas ficam em `diagramas/`, com arquivo `.drawio` para edição e versão visual `.svg` ou `.png` para exibição. As telas do protótipo ficam em `prototipos/`.
 
 ## O exemplo do BiblioTech
 
-A pasta [`exemplo-bibliotech/`](exemplo-bibliotech/) tem as seções do BiblioTech já resolvidas, com os mesmos nomes de arquivo do seu `docs/`. Quando travar, abra a seção do BiblioTech ao lado da sua e pergunte o que eu fiz ali naquele ponto. Copiar a frase trocando o nome do sistema não conta como seção feita.
-
-O exemplo cresce a cada aula no [repositório do modelo](https://github.com/Profe-Berssa-IFPR/2026-APS-modelo/tree/main/exemplo-bibliotech). A cópia que veio para o seu repositório para na seção que existia no dia em que você o criou. Para ver as seções novas, é lá que você olha.
+A pasta [`exemplo-bibliotech/`](exemplo-bibliotech/) contém seções resolvidas do exemplo utilizado na disciplina. O modelo oficial está no [repositório do professor](https://github.com/Profe-Berssa-IFPR/2026-APS-modelo).
 
 ---
 
