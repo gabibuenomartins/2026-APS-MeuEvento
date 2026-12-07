@@ -12,7 +12,7 @@ O MeuEvento é um sistema para ajudar pessoas que precisam organizar uma festa o
 
 ## Documento do projeto
 
-A numeração é a do modelo de trabalho do IFPR. As seções marcadas como concluídas possuem conteúdo no repositório; as decisões que dependem de confirmação da cliente permanecem identificadas no levantamento de requisitos.
+As seções marcadas como concluídas possuem conteúdo no repositório. As necessidades e decisões que dependem de confirmação da cliente permanecem identificadas como pendentes nos documentos.
 
 | Seção | Arquivo | Situação |
 |---|---|---|
@@ -27,7 +27,7 @@ A numeração é a do modelo de trabalho do IFPR. As seções marcadas como conc
 | 4.2.4 Modelagem de Sequência | [docs/4.2.4-sequencia.md](docs/4.2.4-sequencia.md) | ✅ |
 | 4.2.5 Modelagem de Atividade | [docs/4.2.5-atividade.md](docs/4.2.5-atividade.md) | ✅ |
 | 4.2.6 Modelagem de Banco de Dados | [docs/4.2.6-banco-de-dados.md](docs/4.2.6-banco-de-dados.md) | ✅ |
-| 4.2.7 Design de Interface | [docs/4.2.7-design-de-interface.md](docs/4.2.7-design-de-interface.md) | ✅ |
+| 4.2.7 Design de Interface | [docs/4.2.7-design-de-interface.md](docs/4.2.7-design-de-interface.md) | ✅ Documentação e telas estáticas; protótipo navegável no Figma pendente |
 
 ## Tecnologias
 
@@ -35,11 +35,13 @@ A numeração é a do modelo de trabalho do IFPR. As seções marcadas como conc
 
 ## Demonstração
 
-**Protótipo da tela inicial do MeuEvento:**
+**Protótipo de baixa fidelidade — três telas estáticas:**
 
-![Protótipo da tela inicial do MeuEvento](prototipos/tela-inicial.svg)
+1. [Tela inicial](prototipos/tela-inicial.svg)
+2. [Definir data e horário](prototipos/tela-data-horario.svg)
+3. [Confirmação do registro](prototipos/tela-confirmacao.svg)
 
-Fonte: Autoria própria (2026). O protótipo é uma proposta de interface, ainda sujeita à validação com a cliente.
+Fonte: Autoria própria (2026). As telas documentam a proposta de interface. O protótipo clicável e o link público do Figma ainda precisam ser produzidos.
 
 ## Pendências de validação com a cliente
 
