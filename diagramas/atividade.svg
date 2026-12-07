@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1320" viewBox="0 0 1200 1320">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#444"/></marker></defs>
+<style>
+text{font-family:Arial,sans-serif;fill:#222}.lane{stroke-width:2}.action{fill:#fff;stroke:#6c8ebf;stroke-width:2}.system{fill:#fff;stroke:#82b366;stroke-width:2}.decision{fill:#fff2cc;stroke:#d6b656;stroke-width:2}.error{fill:#fff0ef;stroke:#b85450;stroke-width:2}.edge{fill:none;stroke:#444;stroke-width:2;marker-end:url(#arr)}.label{font-size:18px}.small{font-size:16px}
+</style>
+<text x="600" y="38" text-anchor="middle" font-size="26" font-weight="bold">MeuEvento — Definir data e horário</text>
+<rect x="25" y="65" width="560" height="1215" rx="12" fill="#eef5ff" stroke="#6c8ebf" class="lane"/>
+<rect x="615" y="65" width="560" height="1215" rx="12" fill="#eff8ed" stroke="#82b366" class="lane"/>
+<text x="305" y="100" text-anchor="middle" font-size="21" font-weight="bold">Organizadora da festa</text><text x="895" y="100" text-anchor="middle" font-size="21" font-weight="bold">Sistema MeuEvento</text>
+<circle cx="305" cy="145" r="13" fill="#222"/>
+<rect class="action" x="190" y="190" width="230" height="65" rx="12"/><text class="label" x="305" y="218" text-anchor="middle"><tspan x="305">Solicitar registro</tspan><tspan x="305" dy="23">da data e horário</tspan></text>
+<rect class="system" x="780" y="290" width="230" height="65" rx="12"/><text class="label" x="895" y="318" text-anchor="middle"><tspan x="895">Solicitar data</tspan><tspan x="895" dy="23">e horário</tspan></text>
+<rect class="action" x="190" y="390" width="230" height="65" rx="12"/><text class="label" x="305" y="418" text-anchor="middle"><tspan x="305">Informar data</tspan><tspan x="305" dy="23">e horário</tspan></text>
+<polygon class="decision" points="305,500 390,560 305,620 220,560"/><text class="label" x="305" y="555" text-anchor="middle"><tspan x="305">Deseja</tspan><tspan x="305" dy="22">alterar?</tspan></text>
+<rect class="action" x="190" y="675" width="230" height="65" rx="12"/><text class="label" x="305" y="714" text-anchor="middle">Informar novos dados</text>
+<rect class="system" x="780" y="800" width="230" height="65" rx="12"/><text class="label" x="895" y="839" text-anchor="middle">Verificar preenchimento</text>
+<polygon class="decision" points="895,900 985,965 895,1030 805,965"/><text class="label" x="895" y="960" text-anchor="middle"><tspan x="895">Dados</tspan><tspan x="895" dy="22">preenchidos?</tspan></text>
+<rect class="system" x="930" y="1080" width="220" height="65" rx="12"/><text class="label" x="1040" y="1108" text-anchor="middle"><tspan x="1040">Registrar data</tspan><tspan x="1040" dy="22">e horário</tspan></text>
+<rect class="system" x="930" y="1170" width="220" height="65" rx="12"/><text class="label" x="1040" y="1198" text-anchor="middle"><tspan x="1040">Informar registro</tspan><tspan x="1040" dy="22">realizado</tspan></text>
+<circle cx="1040" cy="1260" r="13" fill="white" stroke="#222" stroke-width="3"/><circle cx="1040" cy="1260" r="7" fill="none" stroke="#222" stroke-width="2"/>
+<rect class="error" x="640" y="1080" width="250" height="75" rx="12"/><text class="small" x="765" y="1108" text-anchor="middle"><tspan x="765">Informar que data e horário</tspan><tspan x="765" dy="22">são obrigatórios</tspan></text>
+<circle cx="765" cy="1190" r="13" fill="white" stroke="#222" stroke-width="3"/><circle cx="765" cy="1190" r="7" fill="none" stroke="#222" stroke-width="2"/>
+<path class="edge" d="M305 158 V190"/><path class="edge" d="M305 255 V275 H895 V290"/><path class="edge" d="M895 355 V390 H305"/><path class="edge" d="M305 455 V500"/>
+<path class="edge" d="M305 620 V675"/><text class="small" x="320" y="650">sim</text>
+<path class="edge" d="M390 560 H520 V760 H895 V800"/><text class="small" x="440" y="545">não</text>
+<path class="edge" d="M420 707 H560 V832 H780"/><path class="edge" d="M895 865 V900"/>
+<path class="edge" d="M985 965 H1040 V1080"/><text class="small" x="1000" y="950">sim</text>
+<path class="edge" d="M805 965 H765 V1080"/><text class="small" x="760" y="950">não</text>
+<path class="edge" d="M1040 1145 V1170"/><path class="edge" d="M1040 1235 V1247"/><path class="edge" d="M765 1155 V1177"/>
+</svg>
