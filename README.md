@@ -27,7 +27,7 @@ As seções marcadas como concluídas possuem conteúdo no repositório. As nece
 | 4.2.4 Modelagem de Sequência | [docs/4.2.4-sequencia.md](docs/4.2.4-sequencia.md) | ✅ |
 | 4.2.5 Modelagem de Atividade | [docs/4.2.5-atividade.md](docs/4.2.5-atividade.md) | ✅ |
 | 4.2.6 Modelagem de Banco de Dados | [docs/4.2.6-banco-de-dados.md](docs/4.2.6-banco-de-dados.md) | ✅ |
-| 4.2.7 Design de Interface | [docs/4.2.7-design-de-interface.md](docs/4.2.7-design-de-interface.md) | ✅ Documentação e telas estáticas; protótipo navegável no Figma pendente |
+| 4.2.7 Design de Interface | [docs/4.2.7-design-de-interface.md](docs/4.2.7-design-de-interface.md) | ⚠️ Protótipo de três telas montado e conectado no Figma; link compartilhável e PNGs no repositório pendentes |
 
 ## Tecnologias
 
@@ -35,13 +35,13 @@ As seções marcadas como concluídas possuem conteúdo no repositório. As nece
 
 ## Demonstração
 
-**Protótipo de baixa fidelidade — três telas estáticas:**
+**Protótipo de baixa fidelidade — três telas:**
 
-1. [Tela inicial](prototipos/tela-inicial.svg)
-2. [Definir data e horário](prototipos/tela-data-horario.svg)
-3. [Confirmação do registro](prototipos/tela-confirmacao.svg)
+1. [Tela 1 — Definir data e horário](prototipos/tela-1.png)
+2. [Tela 2 — Confirmação do registro](prototipos/tela-2.png)
+3. [Tela 3 — Organizar o cardápio](prototipos/tela-3.png)
 
-Fonte: Autoria própria (2026). As telas documentam a proposta de interface. O protótipo clicável e o link público do Figma ainda precisam ser produzidos.
+As imagens PNG devem ser exportadas do Figma e adicionadas à pasta `prototipos/` com esses nomes. O link compartilhável do protótipo também deve ser inserido na seção 4.2.7 após a configuração de acesso.
 
 ## Pendências de validação com a cliente
 
