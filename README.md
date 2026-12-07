@@ -41,7 +41,7 @@ As seções marcadas como concluídas possuem conteúdo no repositório. As nece
 2. [Tela 2 — Organizar o cardápio](prototipos/tela-2.png)
 3. [Tela 3 — Confirmação da data e do horário](prototipos/tela-3.png)
 
-As três imagens foram exportadas em PNG e estão armazenadas na pasta `prototipos/`. [Abrir protótipo navegável no Figma](https://www.figma.com/proto/zmzXYwgwFrIEee8k2qD0Hh/Sem-t%C3%ADtulo?node-id=0-1&t=bTpTfAV60723d4AJ-1).
+As três imagens estão em formato PNG e armazenadas na pasta `prototipos/`. [Abrir protótipo navegável no Figma](https://www.figma.com/proto/zmzXYwgwFrIEee8k2qD0Hh/Sem-t%C3%ADtulo?node-id=0-1&t=bTpTfAV60723d4AJ-1).
 
 ## Pendências de validação com a cliente
 
