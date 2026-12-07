@@ -41,7 +41,7 @@ As seções marcadas como concluídas possuem conteúdo no repositório. As nece
 2. [Tela 2 — Confirmação do registro](prototipos/tela-2.png)
 3. [Tela 3 — Organizar o cardápio](prototipos/tela-3.png)
 
-As imagens PNG devem ser exportadas do Figma e adicionadas à pasta `prototipos/` com esses nomes. O link compartilhável do protótipo também deve ser inserido na seção 4.2.7 após a configuração de acesso.
+As imagens PNG devem ser exportadas do Figma e adicionadas à pasta `prototipos/` com esses nomes. [Abrir protótipo navegável no Figma](https://www.figma.com/proto/zmzXYwgwFrIEee8k2qD0Hh/Sem-t%C3%ADtulo?node-id=0-1&t=bTpTfAV60723d4AJ-1).
 
 ## Pendências de validação com a cliente
 
