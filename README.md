@@ -6,7 +6,7 @@ Projeto Integrador de Análise e Projeto de Sistemas, 2026.
 IFPR, Centro de Referência Ponta Grossa. Técnico em Informática Integrado ao Ensino Médio.
 
 Autoria: Gabriele Bueno Martins
-Cliente: Amanda, pessoa que precisa organizar uma festa e não sabe por onde começar.
+Cliente: Ana, pessoa que precisa organizar uma festa e não sabe por onde começar.
 
 ## Apresentação do projeto
 
